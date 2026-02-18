@@ -1,0 +1,23 @@
+# Core
+fastapi>=0.129.0
+uvicorn>=0.41.0
+inngest>=0.5.15
+
+# LLM & Embeddings
+openai>=2.21.0
+
+# Document Parsing
+llama-index-core>=0.14.14
+llama-index-readers-file>=0.5.6
+python-docx>=1.1.0
+
+# Vector Database
+qdrant-client>=1.16.2
+
+# Frontend
+streamlit>=1.54.0
+requests>=2.32.0
+
+# Utilities
+python-dotenv>=1.2.1
+tenacity>=9.1.0
