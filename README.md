@@ -68,9 +68,9 @@ RAG-Production-App/
 ├── custom_types.py      # Pydantic models for the pipeline
 ├── requirements.txt     # Python dependencies
 ├── pyproject.toml       # Project metadata (uv/pip)
-├── .env                 # API keys (not committed)
-├── uploads/             # Uploaded documents (not committed)
-└── qdrant_storage/      # Qdrant local data (not committed)
+├── .env                 # API keys 
+├── uploads/             # Uploaded documents
+└── qdrant_storage/      # Qdrant local data
 ```
 
 ---
